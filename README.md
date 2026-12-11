@@ -1,21 +1,21 @@
 # Student Performance Tracker
 
-# 📊 Data Insights Dashboard Project
+## Project Description
+A Python-based program that records and manages student information and academic grades.
 
-The Student Performance Tracker is an application designed to record, organize, and monitor students' academic performance. It allows users to add, view, edit, delete, and search student grades by subject and quarter. The application also provides summaries such as average grades, highest grades, and lowest grades to help users understand academic progress. 
+## Purpose
+To make recording, searching, editing, and managing student grades easier.
 
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+## Main Features
+- Add student records
+- View student records
+- Search student records
+- Edit student records
+- Delete student records
+- Calculate grade summaries
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+## Intended Users
+Teachers and students.
 
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
+## Data Storage
+Student records will be stored using JSON files.
