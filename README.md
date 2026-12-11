@@ -1,8 +1,8 @@
-# Project_Template_ComputerScience2
+# Student Performance Tracker
 
 # 📊 Data Insights Dashboard Project
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+The Student Performance Tracker is an application designed to record, organize, and monitor students' academic performance. It allows users to add, view, edit, delete, and search student grades by subject and quarter. The application also provides summaries such as average grades, highest grades, and lowest grades to help users understand academic progress. 
 
 ## 📂 Repository Structure
 - `/data` → Contains sample JSON datasets you can choose from.
@@ -19,4 +19,3 @@ This repository serves as a STARTER TEMPLATE for the Yearlong Programming Projec
 - Fork or clone this repository.
 - Open the datasets in the `/data` folder to explore the contents.
 - Follow the proposal template to draft your plan.
-
